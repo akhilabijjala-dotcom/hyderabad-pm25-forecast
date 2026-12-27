@@ -1,0 +1,11 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.py[cod]
+*.joblib
+!station_model.joblib
+*.csv
+!station.csv
+*.json
+!station_metrics.json
